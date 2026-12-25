@@ -203,4 +203,3 @@ A six-month preparation roadmap website focused on SSC Tech (Women) and SSB prep
 \<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:8B6CCB,50\:B69AEF,100\:EEE7FF&height=130&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:8B6CCB,50\:B69AEF,100\:EEE7FF\&height=130\&section=footer)"/>
 
 \</div>
-
