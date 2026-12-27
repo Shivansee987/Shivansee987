@@ -6,44 +6,30 @@
 
 Computer Science & Engineering student at **IILM University, Gurugram** — building thoughtful web experiences and exploring intelligent technology.
 
-<a href="https://shivansee-portfolio1.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-392D60?style=for-the-badge&logo=vercel&logoColor=B88BF4" alt="Portfolio" /></a>
+<a href="https://shivansee-portfolio1.vercel.app"><kbd>PORTFOLIO</kbd></a>
 &nbsp;
-<a href="https://github.com/Shivansee987"><img src="https://img.shields.io/badge/GITHUB-151422?style=for-the-badge&logo=github&logoColor=F5B8C9" alt="GitHub" /></a>
+<a href="https://github.com/Shivansee987"><kbd>GITHUB</kbd></a>
 &nbsp;
-<a href="https://www.linkedin.com/in/shivansee-8b36a0331"><img src="https://img.shields.io/badge/LINKEDIN-392D60?style=for-the-badge&logo=linkedin&logoColor=F5B8C9" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/shivansee-8b36a0331"><kbd>LINKEDIN</kbd></a>
 
 </div>
 
 ## Technical expertise
 
 **Frontend**<br />
-<img src="https://img.shields.io/badge/HTML-392D60?style=flat-square&logo=html5&logoColor=F5B8C9" alt="HTML" />
-<img src="https://img.shields.io/badge/CSS-392D60?style=flat-square&logo=css3&logoColor=F5B8C9" alt="CSS" />
-<img src="https://img.shields.io/badge/JavaScript-392D60?style=flat-square&logo=javascript&logoColor=F5B8C9" alt="JavaScript" />
-<img src="https://img.shields.io/badge/TypeScript-392D60?style=flat-square&logo=typescript&logoColor=F5B8C9" alt="TypeScript" />
-<img src="https://img.shields.io/badge/React-392D60?style=flat-square&logo=react&logoColor=F5B8C9" alt="React" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-392D60?style=flat-square&logo=tailwindcss&logoColor=F5B8C9" alt="Tailwind CSS" />
-<img src="https://img.shields.io/badge/Vite-392D60?style=flat-square&logo=vite&logoColor=F5B8C9" alt="Vite" />
+<kbd>HTML</kbd> <kbd>CSS</kbd> <kbd>JavaScript</kbd> <kbd>TypeScript</kbd> <kbd>React</kbd> <kbd>Tailwind CSS</kbd> <kbd>Vite</kbd>
 
 **Backend**<br />
-<img src="https://img.shields.io/badge/Python-392D60?style=flat-square&logo=python&logoColor=F5B8C9" alt="Python" />
-<img src="https://img.shields.io/badge/Django-392D60?style=flat-square&logo=django&logoColor=F5B8C9" alt="Django" />
-<img src="https://img.shields.io/badge/Django_REST_Framework-392D60?style=flat-square&logo=django&logoColor=F5B8C9" alt="Django REST Framework" />
-<img src="https://img.shields.io/badge/Node.js-392D60?style=flat-square&logo=nodedotjs&logoColor=F5B8C9" alt="Node.js" />
-<img src="https://img.shields.io/badge/Express-392D60?style=flat-square&logo=express&logoColor=F5B8C9" alt="Express" />
+<kbd>Python</kbd> <kbd>Django</kbd> <kbd>Django REST Framework</kbd> <kbd>Node.js</kbd> <kbd>Express</kbd>
 
 **Databases**<br />
-<img src="https://img.shields.io/badge/PostgreSQL-392D60?style=flat-square&logo=postgresql&logoColor=F5B8C9" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Neon-392D60?style=flat-square&logo=neon&logoColor=F5B8C9" alt="Neon" />
-<img src="https://img.shields.io/badge/Redis-392D60?style=flat-square&logo=redis&logoColor=F5B8C9" alt="Redis" />
+<kbd>PostgreSQL</kbd> <kbd>Neon</kbd> <kbd>Redis</kbd>
 
 **AI/ML**<br />
-<img src="https://img.shields.io/badge/Exploring-392D60?style=flat-square&label=AI%2FML&labelColor=151422&color=392D60" alt="Exploring AI and machine learning" />
+<kbd>Exploring AI/ML</kbd>
 
 **Developer tools**<br />
-<img src="https://img.shields.io/badge/Git-392D60?style=flat-square&logo=git&logoColor=F5B8C9" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-392D60?style=flat-square&logo=github&logoColor=F5B8C9" alt="GitHub" />
-<img src="https://img.shields.io/badge/Prisma-392D60?style=flat-square&logo=prisma&logoColor=F5B8C9" alt="Prisma" />
+<kbd>Git</kbd> <kbd>GitHub</kbd> <kbd>Prisma</kbd>
 
 ## Selected work
 
