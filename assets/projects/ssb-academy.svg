@@ -1,29 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="260" viewBox="0 0 600 260" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="220" viewBox="0 0 600 220" role="img" aria-labelledby="title description">
   <title id="title">SSB Academy</title>
-  <desc id="description">A preparation platform for the Services Selection Board process.</desc>
+  <desc id="description">A platform for SSB preparation.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
       <stop stop-color="#151422"/>
       <stop offset="1" stop-color="#392D60"/>
     </linearGradient>
-    <linearGradient id="ridge" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
       <stop stop-color="#B88BF4" stop-opacity=".8"/>
-      <stop offset="1" stop-color="#F5B8C9" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#F5B8C9" stop-opacity=".2"/>
     </linearGradient>
   </defs>
-  <rect width="600" height="260" rx="8" fill="url(#bg)"/>
-  <path d="M28 0v260M572 0v260" stroke="#F5B8C9" stroke-opacity=".14"/>
-  <text x="46" y="43" fill="#F5B8C9" font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing="3">PREPARATION · 03</text>
-  <text x="46" y="111" fill="#FAF8F5" font-family="Georgia, 'Times New Roman', serif" font-size="41">SSB Academy</text>
-  <text x="48" y="145" fill="#F5B8C9" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing=".6">A focused platform for SSB preparation.</text>
-  <path d="M48 174h244" stroke="#B88BF4" stroke-width="1.5"/>
-  <text x="48" y="204" fill="#FAF8F5" fill-opacity=".72" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="1">LEARN  /  PRACTICE  /  PREPARE</text>
-  <g transform="translate(395 0)">
-    <path d="M0 205 73 101l33 43 48-72 74 133Z" fill="url(#ridge)" fill-opacity=".42"/>
-    <path d="m0 205 73-104 33 43 48-72 74 133" fill="none" stroke="#F5B8C9" stroke-opacity=".72" stroke-width="1.5"/>
-    <path d="m45 205 58-82 31 39 28-43 48 86" fill="none" stroke="#B88BF4" stroke-opacity=".88"/>
-    <circle cx="154" cy="72" r="4" fill="#F5B8C9"/>
-    <path d="M148 91h13M154.5 84v13" stroke="#F5B8C9" stroke-opacity=".8"/>
-    <path d="M18 224h191" stroke="#F5B8C9" stroke-opacity=".38"/>
+  <rect width="600" height="220" rx="8" fill="url(#background)"/>
+  <path d="M24 0v220M576 0v220" stroke="#F5B8C9" stroke-opacity=".14"/>
+  <text x="44" y="43" fill="#F5B8C9" font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing="2.5">PREPARATION · 03</text>
+  <text x="42" y="100" fill="#FAF8F5" font-family="Georgia, 'Times New Roman', serif" font-size="36">SSB Academy</text>
+  <text x="44" y="131" fill="#F5B8C9" font-family="Arial, Helvetica, sans-serif" font-size="14">A focused platform for SSB preparation.</text>
+  <path d="M44 153h254" stroke="#B88BF4" stroke-width="1.5"/>
+  <text x="44" y="179" fill="#FAF8F5" fill-opacity=".72" font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing="1">LEARN · PRACTICE · PREPARE</text>
+  <g transform="translate(397 0)">
+    <path d="m0 176 69-96 32 40 45-65 74 121Z" fill="url(#accent)" fill-opacity=".4"/>
+    <path d="m0 176 69-96 32 40 45-65 74 121" fill="none" stroke="#F5B8C9" stroke-opacity=".72" stroke-width="1.5"/>
+    <path d="m43 176 54-75 30 36 27-40 48 79" fill="none" stroke="#B88BF4" stroke-opacity=".88"/>
+    <circle cx="146" cy="55" r="4" fill="#F5B8C9"/>
+    <path d="M14 190h188" stroke="#F5B8C9" stroke-opacity=".38"/>
   </g>
 </svg>

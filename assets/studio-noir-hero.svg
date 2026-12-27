@@ -1,49 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title description">
-  <title id="title">Shivansee — Engineering possibilities</title>
-  <desc id="description">Midnight plum editorial banner with lavender geometry and developer introduction.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title description">
+  <title id="title">Shivansee — Full-stack developer</title>
+  <desc id="description">A midnight plum and lavender profile banner with a clear developer introduction.</desc>
   <defs>
-    <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#151422"/>
-      <stop offset=".58" stop-color="#211B35"/>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#151422"/>
+      <stop offset=".62" stop-color="#211B35"/>
       <stop offset="1" stop-color="#392D60"/>
     </linearGradient>
-    <linearGradient id="orb" x1=".15" y1=".1" x2=".85" y2=".9">
-      <stop offset="0" stop-color="#F5B8C9"/>
-      <stop offset=".48" stop-color="#B88BF4"/>
-      <stop offset="1" stop-color="#392D60"/>
+    <linearGradient id="orb" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#F5B8C9"/>
+      <stop offset="1" stop-color="#B88BF4"/>
     </linearGradient>
-    <linearGradient id="line" x1="0" x2="1">
-      <stop stop-color="#B88BF4" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#B88BF4" stop-opacity=".8"/>
-      <stop offset="1" stop-color="#F5B8C9" stop-opacity="0"/>
-    </linearGradient>
-    <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse">
-      <path d="M38 0H0V38" fill="none" stroke="#F5B8C9" stroke-opacity=".055" stroke-width="1"/>
-    </pattern>
-    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.2" fill="#F5B8C9" fill-opacity=".4"/>
-    </pattern>
   </defs>
-  <rect width="1200" height="420" fill="url(#wash)"/>
-  <rect width="1200" height="420" fill="url(#grid)"/>
-  <path d="M0 338C212 296 365 386 585 325s411-65 615-13v108H0Z" fill="#151422" fill-opacity=".36"/>
-  <path d="M0 350C224 309 370 390 588 335s397-64 612-15" fill="none" stroke="url(#line)" stroke-width="1.5"/>
-  <circle cx="1000" cy="167" r="148" fill="none" stroke="#B88BF4" stroke-opacity=".2"/>
-  <circle cx="1000" cy="167" r="119" fill="none" stroke="#F5B8C9" stroke-opacity=".24"/>
-  <circle cx="1000" cy="167" r="91" fill="url(#orb)" fill-opacity=".19"/>
-  <path d="M908 255 1000 67l92 188Z" fill="none" stroke="#F5B8C9" stroke-opacity=".52" stroke-width="1.2"/>
-  <path d="M941 255 1000 137l59 118Z" fill="#B88BF4" fill-opacity=".12" stroke="#B88BF4" stroke-opacity=".6"/>
-  <path d="M1000 68v187M908 255h184" stroke="#FAF8F5" stroke-opacity=".26" stroke-width="1"/>
-  <circle cx="1000" cy="167" r="5" fill="#F5B8C9"/>
-  <rect x="1083" y="46" width="64" height="64" fill="url(#dots)" opacity=".8"/>
-  <path d="M1127 310h44M1149 288v44" stroke="#F5B8C9" stroke-opacity=".58"/>
-  <path d="M865 68h74" stroke="#B88BF4" stroke-width="2"/>
-  <text x="88" y="73" fill="#F5B8C9" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="4">DEVELOPER · CREATOR · BUILDER</text>
-  <text x="82" y="177" fill="#FAF8F5" font-family="Georgia, 'Times New Roman', serif" font-size="82" letter-spacing="6">SHIVANSEE</text>
-  <path d="M91 204h462" stroke="#B88BF4" stroke-opacity=".8"/>
-  <text x="90" y="247" fill="#F5B8C9" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="3">FULL-STACK DEVELOPER</text>
-  <text x="90" y="276" fill="#F5B8C9" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="3">AI/ML ENTHUSIAST</text>
-  <text x="90" y="305" fill="#F5B8C9" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="3">CREATIVE TECHNOLOGIST</text>
-  <text x="90" y="368" fill="#FAF8F5" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-style="italic" letter-spacing="1.4">ENGINEERING POSSIBILITIES.</text>
-  <text x="1092" y="383" fill="#FAF8F5" fill-opacity=".68" font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing="2">STUDIO NOIR · 01</text>
+  <rect width="1200" height="360" fill="url(#background)"/>
+  <path d="M0 300C240 252 424 335 654 286s364-51 546-14v88H0Z" fill="#151422" fill-opacity=".26"/>
+  <text x="84" y="82" fill="#F5B8C9" font-family="Arial, Helvetica, sans-serif" font-size="24" letter-spacing="4">STUDIO NOIR · DEVELOPER PROFILE</text>
+  <text x="78" y="198" fill="#FAF8F5" font-family="Georgia, 'Times New Roman', serif" font-size="112" letter-spacing="2">SHIVANSEE</text>
+  <path d="M86 222h720" stroke="#B88BF4" stroke-opacity=".8" stroke-width="2"/>
+  <text x="86" y="278" fill="#F5B8C9" font-family="Arial, Helvetica, sans-serif" font-size="39" letter-spacing="1.5">FULL-STACK DEVELOPER</text>
+  <text x="88" y="318" fill="#FAF8F5" fill-opacity=".82" font-family="Arial, Helvetica, sans-serif" font-size="24" letter-spacing="1">REST APIs · SOFTWARE ENGINEERING</text>
+  <circle cx="1018" cy="170" r="112" fill="none" stroke="#B88BF4" stroke-opacity=".28" stroke-width="2"/>
+  <circle cx="1018" cy="170" r="82" fill="url(#orb)" fill-opacity=".15"/>
+  <path d="m950 222 68-136 68 136Z" fill="none" stroke="#F5B8C9" stroke-opacity=".56" stroke-width="2"/>
+  <path d="M1018 86v136M950 222h136" stroke="#FAF8F5" stroke-opacity=".3"/>
+  <circle cx="1018" cy="170" r="5" fill="#F5B8C9"/>
 </svg>
