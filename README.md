@@ -46,9 +46,4 @@ Interested in full-stack development, AI/ML applications, software engineering, 
 
 ## GitHub
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Shivansee987&show_icons=true&hide_border=true&bg_color=0d0b1a&title_color=c4b5fd&icon_color=a78bfa&text_color=cbd5e1" alt="GitHub profile statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shivansee987&layout=compact&langs_count=6&hide_border=true&bg_color=0d0b1a&title_color=c4b5fd&text_color=cbd5e1" alt="Most used programming languages" />
-
-</div>
+[Browse my repositories and contributions](https://github.com/Shivansee987?tab=repositories)
