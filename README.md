@@ -33,7 +33,7 @@ Computer Science & Engineering student at **IILM University, Gurugram** — buil
 
 ## Selected work
 
-<a href="https://github.com/Shivansee987/Projectpulse"><img src="./assets/projects/projectpulse.svg?v=1" alt="ProjectPulse — project planning and scheduling with dashboards, task coordination, and dependency visualization." width="600" /></a>
+<a href="https://github.com/Shivansee987/Projectpulse"><img src="./assets/projects/projectpulse.svg?v=142d06b" alt="ProjectPulse — project planning and scheduling with dashboards, task coordination, and dependency visualization." width="600" /></a>
 
 <a href="https://github.com/Shivansee987/NEP_HARYANA"><img src="./assets/projects/nep-haryana.svg" alt="NEP Haryana — online self-assessment, evidence review, and awards workflow for Haryana institutions." width="600" /></a>
 
