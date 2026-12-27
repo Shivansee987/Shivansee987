@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-labelledby="title description">
+  <title id="title">Let's build something remarkable.</title>
+  <desc id="description">A quiet closing banner in midnight plum and lavender.</desc>
+  <defs>
+    <linearGradient id="footer" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#151422"/>
+      <stop offset=".62" stop-color="#392D60"/>
+      <stop offset="1" stop-color="#211B35"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop stop-color="#F5B8C9" stop-opacity=".15"/>
+      <stop offset=".5" stop-color="#B88BF4"/>
+      <stop offset="1" stop-color="#F5B8C9" stop-opacity=".15"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="170" fill="url(#footer)"/>
+  <path d="M0 22h1200M0 148h1200" stroke="#F5B8C9" stroke-opacity=".15"/>
+  <path d="M70 85h180M950 85h180" stroke="url(#accent)" stroke-width="1.5"/>
+  <circle cx="64" cy="85" r="3" fill="#F5B8C9"/>
+  <circle cx="1136" cy="85" r="3" fill="#F5B8C9"/>
+  <text x="600" y="82" text-anchor="middle" fill="#FAF8F5" font-family="Georgia, 'Times New Roman', serif" font-size="31" letter-spacing="1.8">LET'S BUILD SOMETHING</text>
+  <text x="600" y="119" text-anchor="middle" fill="#F5B8C9" font-family="Georgia, 'Times New Roman', serif" font-size="31" font-style="italic" letter-spacing="1.8">REMARKABLE.</text>
+</svg>
