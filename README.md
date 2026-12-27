@@ -1,168 +1,96 @@
-<!-- =============== ANIMATED HEADER =============== -->
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,35:2563eb,70:00c9ff,100:92fe9d&height=220&section=header&text=Shivansee&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20Problem%20Solver&descAlignY=60&descSize=18" width="100%" />
+
+# Hi, I'm Shivansee <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="32">
+
+[![Profile Views](https://komarev.com/ghpvc/?username=Shivansee987&label=Profile%20Views&color=2563eb&style=for-the-badge)](https://github.com/Shivansee987)
+[![GitHub followers](https://img.shields.io/github/followers/Shivansee987?label=Followers&style=for-the-badge&logo=github&color=181717)](https://github.com/Shivansee987?tab=followers)
+
+</div>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:00C9FF,100:92FE9D&height=220&section=header&text=Shivansee&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20Tech%20Enthusiast&descAlignY=60&descSize=17" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Turning+ideas+into+working+applications;Frontend+%2B+Backend+Development;JavaScript+%7C+Python+%7C+Java;Learning.+Building.+Growing." />
 </p>
 
-<h1 align="center">Hi 👋, I'm Shivansee</h1>
+## About me
 
-<h3 align="center">
-  💻 Software Developer | Problem Solver | Tech Enthusiast
-</h3>
+Software developer focused on building practical, user-friendly applications and improving my skills one project at a time.
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=00C4FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!;Frontend+%26+Backend+Development;Building+Ideas+Into+Reality;Learning+%7C+Building+%7C+Growing+%F0%9F%9A%80" />
-</p>
+- Building across frontend and backend
+- Exploring JavaScript, Python, Java, React and modern web tools
+- Comfortable working with C, SQL and Node.js
+- Interested in useful products, clear interfaces and clean problem-solving
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Shivansee987&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
-</p>
+## Tech stack
 
----
-
-## 👩‍💻 About Me
-
-- 👋 Hi, I'm **Shivansee**.
-- 💻 Passionate about Software Development.
-- 🌱 Always learning and exploring new technologies.
-- 🚀 Interested in Frontend and Backend Development.
-- 🧠 Enjoy solving problems and building applications.
-- 🎯 Working towards becoming a skilled Software Developer.
-- ✨ Believe in consistency, creativity and continuous learning.
-
----
-
-## 🛠️ Tech Stack & Tools
-
-### 💻 Programming Languages
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,java,python,js" />
-</p>
-
-### 🌐 Frontend Development
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,react" />
-</p>
-
-### ⚙️ Backend Development
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs" />
-</p>
-
-### 🗄️ Database
-
-<p align="center">
-  <img src="https://img.shields.io/badge/SQL-Database-4479A1?style=for-the-badge&logo=databricks&logoColor=white" />
-</p>
-
-### 🔧 Tools & Platforms
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</p>
-
----
-
-## 🚀 Featured Projects
-
-### 1. ⚡ Projectpulse
+### Languages
 
 <p>
-  <a href="https://github.com/Shivansee987/Projectpulse">
-    <img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github" />
-  </a>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://skillicons.dev/icons?i=c,java,python,javascript,typescript&theme=dark" />
 </p>
 
-A JavaScript-based project. Explore the repository to discover its features and implementation.
-
-### 2. 📚 NEP HARYANA
+### Web and backend
 
 <p>
-  <a href="https://github.com/Shivansee987/NEP_HARYANA">
-    <img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github" />
-  </a>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs&theme=dark" />
 </p>
 
-A Python-based project related to NEP Haryana.
-
-### 3. 🎯 Targetss
+### Tools
 
 <p>
-  <a href="https://github.com/Shivansee987/Targetss">
-    <img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github" />
-  </a>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/PUBLIC-2EA44F?style=for-the-badge" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white" />
 </p>
 
-A six-month preparation roadmap website for SSC Tech (Women) and SSB preparation.
+## Featured projects
 
----
+| Project | What it is | Built with | Links |
+| :--- | :--- | :--- | :--- |
+| **Projectpulse** | A project management web application | JavaScript, HTML, CSS | [Repository](https://github.com/Shivansee987/Projectpulse) · [Live demo](https://projectpulse-swart.vercel.app) |
+| **NEP HARYANA** | An educational web project for NEP Haryana | Python, JavaScript, HTML, CSS | [Repository](https://github.com/Shivansee987/NEP_HARYANA) · [Live demo](https://nep-haryana.vercel.app) |
+| **Targetss** | A six-month military preparation roadmap for SSC Tech (Women) and SSB preparation | TypeScript, JavaScript, HTML, CSS | [Repository](https://github.com/Shivansee987/Targetss) |
 
-## 📊 GitHub Statistics
+## GitHub analytics
 
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Shivansee987&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shivansee987&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Shivansee987&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Shivansee987&show_icons=true&theme=default&hide_border=true&include_all_commits=true&rank_icon=github">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Shivansee987&layout=compact&theme=tokyonight&hide_border=true&langs_count=8">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shivansee987&layout=compact&theme=default&hide_border=true&langs_count=8">
+</picture>
 
----
+</div>
 
-## 🔥 GitHub Contribution Streak
-
-<p align="center">
+<div align="center">
   <img src="https://streak-stats.demolab.com?user=Shivansee987&theme=tokyonight&hide_border=true" />
-</p>
+</div>
 
----
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Shivansee987&theme=tokyo-night&hide_border=true&area=true" width="96%" />
+</div>
 
-## 🐍 My Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Shivansee987/Shivansee987/output/snake.svg" alt="GitHub Contribution Snake" width="100%" />
-</p>
-
----
-
-## 🌐 Connect With Me
+## Let's connect
 
 <p align="center">
   <a href="https://github.com/Shivansee987">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-
   <a href="https://www.linkedin.com/in/shivansee-8b36a0331">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
 
----
+<div align="center">
 
-## 💡 My Developer Philosophy
+### Think. Code. Create. Innovate.
 
-<h3 align="center">
-  "Think. Code. Create. Innovate." 🚀
-</h3>
+**Keep learning. Keep building. Keep growing.**
 
-<p align="center">
-  💙 Keep Learning. Keep Building. Keep Growing.
-</p>
+</div>
 
-<p align="center">
-  ⭐ Thanks for visiting my GitHub profile! ⭐
-</p>
-
-<!-- =============== FOOTER =============== -->
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:92FE9D,50:00C9FF,100:090979&height=120&section=footer" width="100%" />
-</p>
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:92fe9d,50:00c9ff,100:090979&height=120&section=footer" width="100%" />
