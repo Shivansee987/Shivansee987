@@ -33,13 +33,13 @@ Computer Science & Engineering student at **IILM University, Gurugram** — buil
 
 ## Selected work
 
-<a href="https://github.com/Shivansee987/Projectpulse"><img src="./assets/projects/projectpulse.svg" alt="ProjectPulse — project planning and scheduling with dashboards, task coordination, and dependency visualization." width="600" /></a>
+<a href="https://github.com/Shivansee987/Projectpulse"><img src="./assets/projects/projectpulse.svg?v=1" alt="ProjectPulse — project planning and scheduling with dashboards, task coordination, and dependency visualization." width="600" /></a>
 
 <a href="https://github.com/Shivansee987/NEP_HARYANA"><img src="./assets/projects/nep-haryana.svg" alt="NEP Haryana — online self-assessment, evidence review, and awards workflow for Haryana institutions." width="600" /></a>
 
 <a href="https://ssbacademy-2vhsixyw.manus.space"><img src="./assets/projects/ssb-academy.svg" alt="SSB Academy — SSB preparation platform." width="600" /></a>
 
-<a href="https://nova-pay-app-gold.vercel.app"><img src="./assets/projects/novapay.svg" alt="NovaPay — fictional banking interface demo; not a financial institution." width="600" /></a>
+<a href="https://nova-pay-app-gold.vercel.app"><img src="./assets/projects/novapay.svg?v=1" alt="NovaPay — fictional banking interface demo; not a financial institution." width="600" /></a>
 
 <a href="https://github.com/Shivansee987?tab=repositories"><img src="./assets/projects/trinetra-ai.svg" alt="TriNetra-AI — project name supplied; no public overview or repository found." width="600" /></a>
 
