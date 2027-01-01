@@ -33,7 +33,9 @@ Computer Science &amp; Engineering student at **IILM University, Gurugram**. I b
 ## Selected work
 
 <a href="https://github.com/Shivansee987/VAJRA-NET-AI">
-  <img src="./assets/projects/vajra-net-ai.svg" alt="VAJRA-NET AI — evidence-led defence information verification prototype." width="600" />
+  <img src="./assets/projects/vajra-net-ai.svg"
+       alt="VAJRA-NET AI — Evidence-led Defence Information Verification"
+       width="600" />
 </a>
 
 <a href="https://github.com/Shivansee987/Projectpulse"><img src="./assets/projects/projectpulse.svg?v=profile-refresh-2" alt="ProjectPulse — planning, scheduling, dashboards, and connected project work." width="600" /></a>
